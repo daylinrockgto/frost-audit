@@ -45,6 +45,10 @@ Driven by the Search Console and keyword data in the OpenSEO project: the firm a
 - **Statewide rewrites of existing spokes** so each owns its query: first-offense DUI (penalty table by breath result, the 2024 all-offender interlock rule), domestic violence by degree, expungement (fees, waits, correct circuits), driving under suspension, bench warrants, power of attorney (the § 62-8-109(c) recording rule), living will (the § 44-77-40 witness rules), small estate affidavit (the $45,000 limit and Form 420ES).
 - `meta.py` holds the final titles (≤ 64 characters) and descriptions (≤ 160) for every new and rewritten page; the inline titles in the content files are longer working titles that META overrides.
 
+## December 2026: landlord-tenant pages retired
+
+The firm no longer takes landlord-tenant cases. The hub (`/eviction-lawyer-summerville-sc/`), both spokes (`/south-carolina-eviction-process/`, `/south-carolina-security-deposit-law/`) and the eviction-notice post were removed along with every menu, footer, home card, FAQ, city-page and sidebar link to them. Each old address 301-redirects to the home page through `firm.REDIRECTS`, which writes both `vercel.json` and `.htaccess`. Keep those redirects in place permanently. The Business Profile still lists a "Landlord & tenant litigation" service; remove it there.
+
 ## November 2026 quick wins and posts
 
 Driven by five weeks of Search Console data after the October release (impressions up from ~9,700 to ~29,600 per 28 days; the eviction, deposit, warrants and county court pages at the top of the site).

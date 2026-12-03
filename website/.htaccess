@@ -19,6 +19,10 @@ RewriteRule ^personal-injury/?$ https://www.summervilleaccidentattorney.com/ [R=
 RewriteRule ^author/.*$ /about-us/ [R=301,L]
 RewriteRule ^durable-power-of-attorney/?$ /power-of-attorney/ [R=301,L]
 RewriteRule ^healthcare-power-of-attorney/?$ /power-of-attorney/ [R=301,L]
+RewriteRule ^eviction-lawyer-summerville-sc/?$ / [R=301,L]
+RewriteRule ^south-carolina-eviction-process/?$ / [R=301,L]
+RewriteRule ^south-carolina-security-deposit-law/?$ / [R=301,L]
+RewriteRule ^blog/south-carolina-eviction-notice-5-day-14-day-30-day/?$ / [R=301,L]
 # add a trailing slash to directory-style URLs
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !/$

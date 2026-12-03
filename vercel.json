@@ -60,6 +60,46 @@
       "source": "/healthcare-power-of-attorney/",
       "destination": "/power-of-attorney/",
       "permanent": true
+    },
+    {
+      "source": "/eviction-lawyer-summerville-sc",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eviction-lawyer-summerville-sc/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/south-carolina-eviction-process",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/south-carolina-eviction-process/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/south-carolina-security-deposit-law",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/south-carolina-security-deposit-law/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/south-carolina-eviction-notice-5-day-14-day-30-day",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/south-carolina-eviction-notice-5-day-14-day-30-day/",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [

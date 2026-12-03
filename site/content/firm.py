@@ -51,7 +51,7 @@ DISCLAIMER = ("This website is for informational purposes only and does not crea
               "Nothing here is legal advice for your situation; talk to a licensed South Carolina attorney about your facts.")
 ASIDE_BLURB = "Jack and Tara answer their own phones. Tell us what happened and we'll tell you the next step."
 LLMS_SUMMARY = ("Frost Law Group, LLC is a husband-and-wife law firm in Summerville, South Carolina handling estate planning, "
-                "probate, criminal defense and landlord-tenant matters (evictions, tenant defense, security deposits) for families in Dorchester, Berkeley and "
+                "probate and criminal defense for families in Dorchester, Berkeley and "
                 "Charleston counties. Personal injury cases are handled at summervilleaccidentattorney.com.")
 
 LOGO = "logo.png"  # the firm's logo, pulled from the live site
@@ -78,7 +78,7 @@ ATTORNEYS = {
         byline="Attorney at Law · former Dorchester County Magistrate and Associate Probate Judge",
         aside="Tara served as a Dorchester County Magistrate Judge (2022–2025) and Associate Probate Judge (2025–2026). She has sat on the other side of the probate bench and knows what the court needs to see.",
         alumni=["Charleston School of Law"],
-        knows=["Probate and estate administration", "Estate planning", "Guardianship and conservatorship", "Wills and trusts", "Landlord-tenant and evictions", "Personal injury"],
+        knows=["Probate and estate administration", "Estate planning", "Guardianship and conservatorship", "Wills and trusts", "Personal injury"],
         same_as=["https://www.linkedin.com/in/tara-frost-7b394551/"],
         ld_description="Summerville, SC probate, estate planning and personal injury attorney; former Dorchester County Magistrate Judge and Associate Probate Judge; South Carolina Bar No. 100610.",
     ),
@@ -118,15 +118,13 @@ HUB_SPOKES = {
                 "charleston-county-probate-court", "probate-courts", "guardianship-and-conservatorship", "guardianship-of-minors",
                 "executor-disputes", "will-contests", "trust-administration", "probate-attorney-charleston-sc"],
     "criminal-defense": ["dui-lawyer-summerville-sc", "drug-charges", "domestic-violence-defense", "bond-hearings", "expungements", "traffic-tickets", "arrest-warrants"],
-    "eviction-lawyer-summerville-sc": ["south-carolina-eviction-process", "south-carolina-security-deposit-law"],
 }
-HUB_ATTORNEY = {"estate-planning-attorney": "tara", "probate": "tara", "criminal-defense": "jack", "eviction-lawyer-summerville-sc": "tara"}
+HUB_ATTORNEY = {"estate-planning-attorney": "tara", "probate": "tara", "criminal-defense": "jack"}
 
 NAV = [
     ("Estate Planning", "estate-planning-attorney", HUB_SPOKES["estate-planning-attorney"][:8], "All estate planning services"),
     ("Probate", "probate", HUB_SPOKES["probate"], "All probate services"),
     ("Criminal Defense", "criminal-defense", [s for s in HUB_SPOKES["criminal-defense"] if s != "dui-lawyer-summerville-sc"], "All criminal defense services"),
-    ("Landlord-Tenant", "eviction-lawyer-summerville-sc", HUB_SPOKES["eviction-lawyer-summerville-sc"], "All landlord-tenant services"),
     ("Personal Injury", PI_SITE, [], ""),  # external: the injury site owns every injury page
     ("About", "about-us", ["attorneys/jack-frost", "attorneys/tara-frost", "reviews", "service-areas", "faq"], "Our team"),
     ("In the Know", "blog", [], ""),
@@ -134,7 +132,7 @@ NAV = [
 
 FOOTER_PRACTICE = [("Estate planning", "estate-planning-attorney"), ("Wills", "last-will-and-testament"), ("Revocable living trusts", "revocable-trust"),
                    ("Powers of attorney", "power-of-attorney"), ("Probate", "probate"), ("Guardianship & conservatorship", "guardianship-and-conservatorship"),
-                   ("Criminal defense", "criminal-defense"), ("Expungements", "expungements"), ("Evictions & landlord-tenant", "eviction-lawyer-summerville-sc"),
+                   ("Criminal defense", "criminal-defense"), ("Expungements", "expungements"),
                    ("County probate court guides", "probate-courts")]
 FOOTER_EXPLORE = [("Our team", "about-us"), ("Jack C. Frost", "attorneys/jack-frost"), ("Tara L. Frost", "attorneys/tara-frost"), ("Client reviews", "reviews"),
                   ("In the Know (blog)", "blog"), ("Frequently asked questions", "faq"), ("Contact & directions", "contact-us"),
@@ -155,6 +153,11 @@ REDIRECTS = [
     ("author/.*", "/about-us/"),
     ("durable-power-of-attorney/?", "/power-of-attorney/"),
     ("healthcare-power-of-attorney/?", "/power-of-attorney/"),
+    # Landlord-tenant pages retired December 2026 (the firm no longer takes these cases); 301 to the home page.
+    ("eviction-lawyer-summerville-sc/?", "/"),
+    ("south-carolina-eviction-process/?", "/"),
+    ("south-carolina-security-deposit-law/?", "/"),
+    ("blog/south-carolina-eviction-notice-5-day-14-day-30-day/?", "/"),
 ]
 
 # Courts and places come from the verified local data file (built from official sources).

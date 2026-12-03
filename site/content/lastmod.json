@@ -1,7 +1,7 @@
 {
  "about-us": {
-  "hash": "e5b21ec8d2d983d2",
-  "lastmod": "2026-10-05"
+  "hash": "19cda3f3ae82b784",
+  "lastmod": "2026-12-03"
  },
  "accessibility": {
   "hash": "d9f51b5a109bfd1b",
@@ -20,64 +20,60 @@
   "lastmod": "2026-09-17"
  },
  "attorneys/tara-frost": {
-  "hash": "d592feb201b4eedf",
-  "lastmod": "2026-10-05"
+  "hash": "53c33b8d3850fe05",
+  "lastmod": "2026-12-03"
  },
  "berkeley-county-probate-court": {
   "hash": "adc8cfe5795ed531",
   "lastmod": "2026-11-13"
  },
  "blog": {
-  "hash": "d7c8b3043dc30aac",
-  "lastmod": "2026-11-13"
+  "hash": "9b1203e9d26aa5f1",
+  "lastmod": "2026-12-03"
  },
  "blog/do-i-need-a-probate-lawyer-south-carolina-reddit": {
-  "hash": "a5328b02fca54903",
-  "lastmod": "2026-11-13"
+  "hash": "2363444259beaef0",
+  "lastmod": "2026-12-03"
  },
  "blog/domestic-violence-arrest-first-72-hours-dorchester-county": {
-  "hash": "e38b7cc1206d2b2b",
-  "lastmod": "2026-11-13"
+  "hash": "bc74a5f5cc5acd3a",
+  "lastmod": "2026-12-03"
  },
  "blog/expungement-clinics-who-qualifies-dorchester-berkeley": {
-  "hash": "1dbdaf0a2c27208b",
-  "lastmod": "2026-11-13"
+  "hash": "eb964201e9c488db",
+  "lastmod": "2026-12-03"
  },
  "blog/guardianship-aging-parent-summerville": {
-  "hash": "d0bb17e487370d08",
-  "lastmod": "2026-11-13"
+  "hash": "e3ee84dee4d5e991",
+  "lastmod": "2026-12-03"
  },
  "blog/health-care-power-of-attorney-vs-living-will-south-carolina": {
-  "hash": "10d7615f257f83c8",
-  "lastmod": "2026-11-13"
+  "hash": "d7c8955d64311b2c",
+  "lastmod": "2026-12-03"
  },
  "blog/hurricane-season-documents-dorchester-county": {
-  "hash": "b5b223f4833f2f5c",
-  "lastmod": "2026-11-13"
+  "hash": "6579f6b8cdc9d4ee",
+  "lastmod": "2026-12-03"
  },
  "blog/new-summerville-residents-estate-plan": {
-  "hash": "7e056fd8ab5561e9",
-  "lastmod": "2026-11-13"
+  "hash": "d8fc2eee12a96957",
+  "lastmod": "2026-12-03"
  },
  "blog/school-zone-traffic-enforcement-summerville": {
-  "hash": "be567932f4fa1496",
-  "lastmod": "2026-11-13"
- },
- "blog/south-carolina-eviction-notice-5-day-14-day-30-day": {
-  "hash": "c5e991e54dee6654",
-  "lastmod": "2026-11-13"
+  "hash": "d8a078ee8749bbdc",
+  "lastmod": "2026-12-03"
  },
  "blog/south-carolina-small-estate-limit-45000": {
-  "hash": "58c5e4c27ca4bbaa",
-  "lastmod": "2026-11-13"
+  "hash": "dd51c834d443da69",
+  "lastmod": "2026-12-03"
  },
  "blog/summerville-address-berkeley-county-what-it-means": {
-  "hash": "bcf55cb843642ec1",
-  "lastmod": "2026-11-13"
+  "hash": "1db36d4db49772b1",
+  "lastmod": "2026-12-03"
  },
  "blog/unpaid-ticket-bench-warrant-suspended-license-south-carolina": {
-  "hash": "74ea6e277265e2a4",
-  "lastmod": "2026-11-13"
+  "hash": "dd84bfa07438a94d",
+  "lastmod": "2026-12-03"
  },
  "bond-hearings": {
   "hash": "fb133ed0191ff0b7",
@@ -139,10 +135,6 @@
   "hash": "cc15635409db397e",
   "lastmod": "2026-10-05"
  },
- "eviction-lawyer-summerville-sc": {
-  "hash": "380b29173d4ba26c",
-  "lastmod": "2026-11-13"
- },
  "executor-disputes": {
   "hash": "606ec524fcb7d847",
   "lastmod": "2026-11-13"
@@ -156,8 +148,8 @@
   "lastmod": "2026-10-05"
  },
  "faq": {
-  "hash": "d1698ceeaae95b2c",
-  "lastmod": "2026-10-05"
+  "hash": "a5241088407587d0",
+  "lastmod": "2026-12-03"
  },
  "guardianship-and-conservatorship": {
   "hash": "8cbcebee7df1a36e",
@@ -172,8 +164,8 @@
   "lastmod": "2026-10-05"
  },
  "home": {
-  "hash": "1f81ace2760bbfe0",
-  "lastmod": "2026-11-13"
+  "hash": "749fa62d99c5cb00",
+  "lastmod": "2026-12-03"
  },
  "last-will-and-testament": {
   "hash": "58fb4931057fe344",
@@ -220,128 +212,120 @@
   "lastmod": "2026-11-13"
  },
  "service-areas/cane-bay": {
-  "hash": "ba2bc78ddf6e58c1",
-  "lastmod": "2026-11-13"
+  "hash": "66bbaca74db6bb25",
+  "lastmod": "2026-12-03"
  },
  "service-areas/carnes-crossroads": {
-  "hash": "8996830faf8b58af",
-  "lastmod": "2026-11-13"
+  "hash": "c97ac9c023dccca6",
+  "lastmod": "2026-12-03"
  },
  "service-areas/charleston": {
-  "hash": "5286d2bcfe31df6c",
-  "lastmod": "2026-11-13"
+  "hash": "d8de6ef0c3f5912a",
+  "lastmod": "2026-12-03"
  },
  "service-areas/daniel-island": {
-  "hash": "622d40ee6a583ae6",
-  "lastmod": "2026-11-13"
+  "hash": "e890e60421188e37",
+  "lastmod": "2026-12-03"
  },
  "service-areas/goose-creek": {
-  "hash": "16583709991a1c3d",
-  "lastmod": "2026-11-30"
+  "hash": "3019918ad2cdb873",
+  "lastmod": "2026-12-03"
  },
  "service-areas/hanahan": {
-  "hash": "295541e35ad31d65",
-  "lastmod": "2026-11-13"
+  "hash": "3da8f702c9ed3434",
+  "lastmod": "2026-12-03"
  },
  "service-areas/harleyville": {
-  "hash": "8585c4c6c1628889",
-  "lastmod": "2026-11-13"
+  "hash": "55b4fadebe970aad",
+  "lastmod": "2026-12-03"
  },
  "service-areas/hollywood": {
-  "hash": "432b4fcbfc6919aa",
-  "lastmod": "2026-11-13"
+  "hash": "fad6a4b409e16461",
+  "lastmod": "2026-12-03"
  },
  "service-areas/james-island": {
-  "hash": "13bfb097cf3ec794",
-  "lastmod": "2026-11-13"
+  "hash": "e59702d738262ed1",
+  "lastmod": "2026-12-03"
  },
  "service-areas/jedburg": {
-  "hash": "4ae3c0825064b87a",
-  "lastmod": "2026-11-13"
+  "hash": "ce80aa749546921f",
+  "lastmod": "2026-12-03"
  },
  "service-areas/johns-island": {
-  "hash": "c403040ae0b7ecd9",
-  "lastmod": "2026-11-13"
+  "hash": "061e0d719df9607e",
+  "lastmod": "2026-12-03"
  },
  "service-areas/knightsville": {
-  "hash": "c1f62b38bdf20bce",
-  "lastmod": "2026-11-13"
+  "hash": "a4ca913defee1225",
+  "lastmod": "2026-12-03"
  },
  "service-areas/ladson": {
-  "hash": "7b96213a00298d03",
-  "lastmod": "2026-11-13"
+  "hash": "ddb922c9acdabfaf",
+  "lastmod": "2026-12-03"
  },
  "service-areas/lincolnville": {
-  "hash": "997621f05a20ab92",
-  "lastmod": "2026-11-13"
+  "hash": "58aa08b4a24faee9",
+  "lastmod": "2026-12-03"
  },
  "service-areas/moncks-corner": {
-  "hash": "4a1b04a87b3b3219",
-  "lastmod": "2026-11-13"
+  "hash": "8d3a646f05e833ad",
+  "lastmod": "2026-12-03"
  },
  "service-areas/mount-pleasant": {
-  "hash": "2cd835713c536ba9",
-  "lastmod": "2026-11-13"
+  "hash": "04291904b30bf542",
+  "lastmod": "2026-12-03"
  },
  "service-areas/nexton": {
-  "hash": "e4850d5d4844e89d",
-  "lastmod": "2026-11-13"
+  "hash": "da8413e5f5bd1d26",
+  "lastmod": "2026-12-03"
  },
  "service-areas/north-charleston": {
-  "hash": "f484d516af03fc52",
-  "lastmod": "2026-11-30"
+  "hash": "beb6491b5fd1d75f",
+  "lastmod": "2026-12-03"
  },
  "service-areas/ravenel": {
-  "hash": "83d0d37c0963a02a",
-  "lastmod": "2026-11-13"
+  "hash": "e186ae07ba1f391e",
+  "lastmod": "2026-12-03"
  },
  "service-areas/reevesville": {
-  "hash": "8d864a25320e531f",
-  "lastmod": "2026-11-13"
+  "hash": "89d6c5079bddc423",
+  "lastmod": "2026-12-03"
  },
  "service-areas/ridgeville": {
-  "hash": "fc17683aa818aed1",
-  "lastmod": "2026-11-13"
+  "hash": "8b5f86e28531c034",
+  "lastmod": "2026-12-03"
  },
  "service-areas/sangaree": {
-  "hash": "5407bcb2362407b5",
-  "lastmod": "2026-11-13"
+  "hash": "657f78eac13e0ba7",
+  "lastmod": "2026-12-03"
  },
  "service-areas/st-george": {
-  "hash": "4cd50e7a61211b54",
-  "lastmod": "2026-11-13"
+  "hash": "d50626c9c26ccf85",
+  "lastmod": "2026-12-03"
  },
  "service-areas/summerville": {
-  "hash": "130ec8788a7f00d3",
-  "lastmod": "2026-11-13"
+  "hash": "b4a22c9b0aa7b81b",
+  "lastmod": "2026-12-03"
  },
  "service-areas/walterboro": {
-  "hash": "f5f1f972990213af",
-  "lastmod": "2026-10-05"
+  "hash": "04071f2d8d64d266",
+  "lastmod": "2026-12-03"
  },
  "service-areas/west-ashley": {
-  "hash": "0788f626da38c280",
-  "lastmod": "2026-11-13"
+  "hash": "265413a26934fb3c",
+  "lastmod": "2026-12-03"
  },
  "small-estate-affidavit": {
   "hash": "40fb20872f3d0e3d",
   "lastmod": "2026-11-13"
- },
- "south-carolina-eviction-process": {
-  "hash": "d5718f1343f44636",
-  "lastmod": "2026-11-13"
- },
- "south-carolina-security-deposit-law": {
-  "hash": "531c1066f7da9ab5",
-  "lastmod": "2026-10-05"
  },
  "special-needs-planning": {
   "hash": "5768fcb54b9cbff7",
   "lastmod": "2026-10-05"
  },
  "team/cassie-snyder": {
-  "hash": "9a464adfa9f23bf4",
-  "lastmod": "2026-10-05"
+  "hash": "a48901c824f8b5f2",
+  "lastmod": "2026-12-03"
  },
  "terms-of-use": {
   "hash": "551c95008d565de2",

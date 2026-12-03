@@ -4,7 +4,7 @@ Kept in one place so they can be tuned without touching page copy. Applied by ba
 """
 META = {
     "home": ("Summerville SC Estate, Probate & Criminal Defense Attorneys",
-        "Jack and Tara Frost handle estate planning, probate, criminal defense and landlord-tenant matters for Dorchester, Berkeley and Charleston County families."),
+        "Jack and Tara Frost handle estate planning, probate and criminal defense for Dorchester, Berkeley and Charleston County families."),
     "about-us": ("Our Team | Frost Law Group, Summerville SC",
                  "Meet Jack and Tara Frost, a former detective and a former probate judge, plus paralegal Cassie Snyder and two comfort dogs, at Frost Law Group in Summerville."),
     "attorneys/jack-frost": ("Jack C. Frost | Criminal Defense Attorney, Summerville SC",
@@ -101,16 +101,7 @@ META = {
         "Probate and estate administration in the Charleston County Probate Court from a former probate judge thirty minutes up I-26: estates, real estate, disputes."),
     "estate-planning-attorney-charleston-sc": ("Estate Planning Attorney Serving Charleston, SC | Frost Law",
         "Wills, trusts, powers of attorney and living wills for Charleston County families: coastal property, recording at the Charleston ROD, new-resident reviews."),
-    # landlord-tenant
-    "eviction-lawyer-summerville-sc": ("Eviction & Landlord-Tenant Attorney in Summerville, SC",
-        "Evictions, tenant defense, security deposits and leases in the Dorchester, Berkeley and Charleston County magistrate courts, from a former magistrate judge."),
-    "south-carolina-eviction-process": ("South Carolina Eviction Process: Notices, Timeline & Cost",
-        "How eviction works in South Carolina, step by step: the notices, the $40 Application for Ejectment, the tenant's ten days, the hearing and the writ."),
-    "south-carolina-security-deposit-law": ("SC Security Deposit Law | 30-Day Rule & Triple Damages",
-        "South Carolina security deposit law (§ 27-40-410): the thirty-day return rule, lawful deductions, the three-times penalty and how to sue in magistrate court."),
     # posts, November 2026
-    "blog/south-carolina-eviction-notice-5-day-14-day-30-day": ("South Carolina Eviction Notice: 5-Day, 14-Day & 30-Day",
-        "What each South Carolina eviction notice must say, when the law requires it, how to deliver it, and sample wording for the 5-day, 14-day and 30-day notices."),
     "blog/health-care-power-of-attorney-vs-living-will-south-carolina": ("Health Care POA vs. Living Will in South Carolina",
         "How a South Carolina health care power of attorney differs from a living will, who decides if you have neither, how each is signed, and why you need both."),
     "blog/south-carolina-small-estate-limit-45000": ("SC Small Estate Limit Is Now $45,000: Who Skips Probate",
